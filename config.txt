@@ -1,0 +1,2 @@
+env name : newsenv
+python version : 3.9
